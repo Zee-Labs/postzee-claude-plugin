@@ -49,7 +49,7 @@ Just talk naturally:
 
 ## Supported Platforms
 
-Instagram, Facebook, LinkedIn, X (Twitter), TikTok, YouTube, Pinterest, Threads, Bluesky, Mastodon, Discord, Slack, Telegram, Reddit, and 15+ more.
+Instagram, Facebook, LinkedIn, X (Twitter), TikTok, YouTube, Pinterest, Bluesky, Mastodon, Discord, Slack, Telegram, Reddit, and 15+ more. Threads and Google Business Profile are coming soon.
 
 ## Troubleshooting
 

@@ -11,7 +11,7 @@
     {
       "name": "postzee",
       "description": "Generate AI images/videos and post to 30+ social media platforms with Postzee",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "author": {
         "name": "Zee Labs LLC",
         "email": "support@postzee.app"

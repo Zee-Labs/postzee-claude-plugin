@@ -1,6 +1,6 @@
 {
   "name": "postzee",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Generate AI images/videos and post to 30+ social media platforms with Postzee",
   "homepage": "https://postzee.app",
   "author": {
@@ -13,7 +13,7 @@
     "api_key": {
       "type": "string",
       "title": "Postzee API Key",
-      "description": "Your Postzee API Key (NOT the MCP URL). Get it at dashboard.postzee.app → Settings → Public API → click Reveal",
+      "description": "Your Postzee API Key (NOT the MCP URL). Get it at postzee.app → Settings → Public API → click Reveal",
       "sensitive": true
     }
   }

@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "postzee",
-      "description": "Generate AI images/videos and post to 30+ social media platforms with Postzee",
+      "description": "Generate AI images/videos and post to 25+ social media platforms with Postzee",
       "version": "1.3.0",
       "author": {
         "name": "Zee Labs LLC",

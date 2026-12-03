@@ -1,6 +1,6 @@
 # Postzee Plugin for Claude Code
 
-Generate AI images and videos, then post them to 30+ social media platforms — all from your AI agent.
+Generate AI images and videos, then post them to 25+ social media platforms — all from your AI agent.
 
 ## Installation
 
